@@ -2,20 +2,44 @@
 @tailwind components;
 @tailwind utilities;
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+.container{
+  margin: 0 auto;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+h2{
+  font-size: 30px;
+  font-weight: 500;
+}
+.m-50{
+  margin:50px 0 ;
+}
+.about-line{
+  position: relative;
+}
+.about-line::before {
+  content: '';
+
+  position: absolute;
+  width: 40px; /* Adjust line width */
+  height: 2px; /* Line thickness */
+  background-color: #FF4D4D; /* Same red color */
+  left: 127px;
+  top: 57%;
+  transform: translateY(-50%);
+}
+.abtpic img{
+  margin: 50px 0;
+width: 250px;
 }
 
-body {
-  color: var(--foreground);
-  background: var(--background);
-  font-family: Arial, Helvetica, sans-serif;
+.slider-img{
+  margin: 0 !important;
+  width:100% !important;
+}
+.swiper {
+  width: 100%;
+}
+.swip-img{
+  width: 100%!important;
+  height: 1200px;
 }
